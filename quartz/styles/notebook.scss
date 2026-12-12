@@ -400,6 +400,16 @@
   }
 }
 
+// Keep the SVGs at their intrinsic aspect ratios before readers jump to a section.
+body[data-slug="resources/study-notes/gpu/llm-inference-tips-and-notes"] article img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 40rem;
+  margin: 1.5rem auto;
+  content-visibility: visible;
+}
+
 // Keep the tag directory scannable. Each tag already has its own full list.
 body[data-slug="tags/index"] .reading .center > .popover-hint > div {
   display: flex;

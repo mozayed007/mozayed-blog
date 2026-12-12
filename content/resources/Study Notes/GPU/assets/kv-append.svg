@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="306" viewBox="0 0 600 306" role="img" aria-labelledby="title desc">
+<title id="title">What the KV cache stores</title>
+<desc id="desc">A new input token adds one key and one value per KV head at each layer. The query uses the keys and values from all four visible positions.</desc>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#36476a" opacity=".46"/></pattern><pattern id="idle" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="10" height="10" fill="#202c47"/><path d="M0 0V10" stroke="#475779" stroke-width="3"/></pattern></defs>
+<rect x="0" y="0" width="600" height="306" rx="0" fill="#101a33" fill-opacity="1" stroke="none" stroke-width="1.5"/><rect x="0" y="0" width="600" height="306" rx="0" fill="url(#grid)" fill-opacity="1" stroke="none" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="39" font-size="24" fill="#f1f5ff" text-anchor="start" font-weight="700">One layer, one KV head</text>
+<text x="262" y="88" font-size="21" fill="#b6a0ff" text-anchor="middle" font-weight="600">Reuse cached entries</text>
+<text x="518" y="88" font-size="21" fill="#60e4d2" text-anchor="middle" font-weight="600">Append</text>
+<text x="24" y="146" font-size="22" fill="#b6c4de" text-anchor="start" font-weight="500">Keys</text>
+<rect x="121" y="113" width="87" height="46" rx="8" fill="#b6a0ff" fill-opacity="0.13" stroke="#b6a0ff" stroke-width="1.5"/>
+<text x="164.5" y="143.14" font-size="21" fill="#b6a0ff" text-anchor="middle" font-weight="600">K1</text>
+<rect x="221" y="113" width="87" height="46" rx="8" fill="#b6a0ff" fill-opacity="0.13" stroke="#b6a0ff" stroke-width="1.5"/>
+<text x="264.5" y="143.14" font-size="21" fill="#b6a0ff" text-anchor="middle" font-weight="600">K2</text>
+<rect x="321" y="113" width="87" height="46" rx="8" fill="#b6a0ff" fill-opacity="0.13" stroke="#b6a0ff" stroke-width="1.5"/>
+<text x="364.5" y="143.14" font-size="21" fill="#b6a0ff" text-anchor="middle" font-weight="600">K3</text>
+<rect x="465" y="113" width="87" height="46" rx="8" fill="#60e4d2" fill-opacity="0.13" stroke="#60e4d2" stroke-width="1.5"/>
+<text x="508.5" y="143.14" font-size="21" fill="#60e4d2" text-anchor="middle" font-weight="600">K4</text>
+<text x="24" y="206" font-size="22" fill="#b6c4de" text-anchor="start" font-weight="500">Values</text>
+<rect x="121" y="173" width="87" height="46" rx="8" fill="#b6a0ff" fill-opacity="0.13" stroke="#b6a0ff" stroke-width="1.5"/>
+<text x="164.5" y="203.14" font-size="21" fill="#b6a0ff" text-anchor="middle" font-weight="600">V1</text>
+<rect x="221" y="173" width="87" height="46" rx="8" fill="#b6a0ff" fill-opacity="0.13" stroke="#b6a0ff" stroke-width="1.5"/>
+<text x="264.5" y="203.14" font-size="21" fill="#b6a0ff" text-anchor="middle" font-weight="600">V2</text>
+<rect x="321" y="173" width="87" height="46" rx="8" fill="#b6a0ff" fill-opacity="0.13" stroke="#b6a0ff" stroke-width="1.5"/>
+<text x="364.5" y="203.14" font-size="21" fill="#b6a0ff" text-anchor="middle" font-weight="600">V3</text>
+<rect x="465" y="173" width="87" height="46" rx="8" fill="#60e4d2" fill-opacity="0.13" stroke="#60e4d2" stroke-width="1.5"/>
+<text x="508.5" y="203.14" font-size="21" fill="#60e4d2" text-anchor="middle" font-weight="600">V4</text>
+<path d="M432 107V222" stroke="#3e5075" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M122 237v8h430v-8" stroke="#83baff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="336" y="282" font-size="21" fill="#83baff" text-anchor="middle" font-weight="600">The new query attends to positions 1–4</text>
+</g>
+</svg>
