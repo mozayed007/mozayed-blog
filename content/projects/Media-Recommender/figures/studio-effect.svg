@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="328" viewBox="0 0 640 328" role="img" aria-labelledby="title desc">
+  <title id="title">Recommendations that share a studio</title>
+  <desc id="desc">With 10 neighbors for each of 20 anime, the same-studio share rises from 40% to 88.5% when studio names are added to the ranking.</desc>
+  <rect x="0" y="0" width="640" height="328" rx="10" fill="#101b33"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+  <text x="26" y="42" font-size="28" font-weight="700" fill="#f2f6ff" text-anchor="start">How often did the studio match?</text>
+  <text x="26" y="79" font-size="22" font-weight="500" fill="#bbc9e3" text-anchor="start">20 starting titles × 10 recommendations each</text>
+  <text x="26" y="128" font-size="23" font-weight="700" fill="#bda8ff" text-anchor="start">Genres + rating</text>
+  <text x="614" y="128" font-size="23" font-weight="700" fill="#f2f6ff" text-anchor="end">80 / 200</text>
+  <rect x="26" y="144" width="588" height="47" rx="6" fill="#283955"/>
+  <rect x="26" y="144" width="235.2" height="47" rx="6" fill="#bda8ff"/>
+  <text x="42" y="176" font-size="24" font-weight="700" fill="#101b33" text-anchor="start">40%</text>
+  <text x="26" y="240" font-size="23" font-weight="700" fill="#62e4cf" text-anchor="start">Genres + rating + studio</text>
+  <text x="614" y="240" font-size="23" font-weight="700" fill="#f2f6ff" text-anchor="end">177 / 200</text>
+  <rect x="26" y="256" width="588" height="47" rx="6" fill="#283955"/>
+  <rect x="26" y="256" width="520.38" height="47" rx="6" fill="#62e4cf"/>
+  <text x="42" y="288" font-size="24" font-weight="700" fill="#101b33" text-anchor="start">88.5%</text>
+  </g>
+</svg>

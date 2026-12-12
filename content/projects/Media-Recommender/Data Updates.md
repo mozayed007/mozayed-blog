@@ -1,70 +1,74 @@
 ---
-title: Data Overview
+title: "Which anime make it into semantic search?"
+description: "Following 29,573 catalog rows through duplicate removal, missing synopses, and vector indexing."
 tags:
-  - NLP
   - project
+  - anime
   - recommender
-  - content-based-filtering
+  - data-quality
 date: 2026-05-25
+modified: 2026-12-12
 ---
 
-# Data Management - Initial thoughts
+<div id="data-management---initial-thoughts"></div>
 
-If your data is updated every three months, you can handle this in LlamaIndex by re-indexing your data. Here's a high-level overview of how you might do this:
+An anime can appear in the catalog and still be missing from semantic search. I counted how often that happens before the embedding model even sees the data.
 
-1. **Load New Data**: Load the new data from your data source. This could be a CSV file, a Parquet file, a database, or any other source.
+My local copy of `anime_Jan26.parquet` contained **29,573 rows**. After I applied the same duplicate and synopsis checks as the [serving code](https://github.com/mozayed007/Media-Recommender/blob/0de62b1869ae8b1c641f6073a198fe757cbdee8a/backend/app/services/recommender.py), **24,537 rows** were eligible for embedding.
 
-2. **Compute Embeddings**: Use your language model to compute the embeddings of the anime descriptions in the new data.
+![The catalog contains 29,573 rows. Removing one duplicate leaves 29,572 IDs. Of those, 5,035 lack a synopsis and 24,537 pass the ingestion check.](figures/catalog-coverage.svg)
 
-3. **Update the Index**: Add the new data to the LlamaIndex. If an anime already exists in the index (based on some unique identifier like an ID or name), update its entry with the new data. Otherwise, add a new entry for the anime.
+<div id="record-management"></div>
 
-Here's a basic example of how you might implement this in code:
+## Where did the other rows go?
+
+The loader renames `id` to `media_id` and `mean` to `score`. It keeps the first row for each ID. One ID appeared twice in this snapshot, leaving 29,572 distinct titles by ID.
+
+The next step matters more. The ingestion job skips rows with a null synopsis. That rules out **5,035 titles**, about 17% of the catalog, even if they have a rating and useful tags. The [metadata comparison](./General%20Plan.md) can still use those rows.
+
+Missing descriptions were unevenly distributed. Here are three formats from the same snapshot, after removing the duplicate.
+
+| Format | Catalog IDs | Missing synopsis | Eligible |
+| ------ | ----------: | ---------------: | -------: |
+| TV     |       8,544 |            2,358 |    6,186 |
+| Movie  |       4,961 |            1,092 |    3,869 |
+| Music  |       4,186 |               81 |    4,105 |
+
+About 28% of TV entries lost their chance to appear through this path, compared with about 2% of music entries. If a search returns too few TV titles, I’d check the candidate pool before changing the model.
+
+<div id="simple-record-management"></div>
+
+## Reproducing the count
+
+This runs from the repository root with pandas, a Parquet reader, and the January snapshot. The file is local and isn’t bundled with the public repository.
 
 ```python
-def update_index(self, new_data_path):
-	# Load the new data
-	new_data = self.load_data(new_data_path)
+import pandas as pd
 
-	for anime in new_data:
-		# Compute the embedding of the anime description
-		embedding = self.language_model.encode(anime.description)
+raw = pd.read_parquet("backend/data/raw/anime_Jan26.parquet")
+catalog = raw.drop_duplicates("id", keep="first")
+eligible = catalog.dropna(subset=["synopsis"])
+blank = eligible["synopsis"].str.strip().eq("")
 
-		# If the anime already exists in the index, update its entry
-		if self.index.exists(anime.id):
-			self.index.update(anime.id, embedding, anime.categorical_features)
-		# Otherwise, add a new entry for the anime
-		else:
-			self.index.add(anime.id, embedding, anime.categorical_features)
+print(len(raw), len(catalog), len(eligible), blank.sum())
+# 29573 29572 24537 6
+print(pd.crosstab(catalog["media_type"], catalog["synopsis"].notna()))
 ```
 
-Please note that this is a basic example. You’ll need to modify it according to your specific requirements and the actual structure of your data. Also, remember to handle exceptions and edge cases in your code to make it robust and reliable.
+The last count caught a small surprise. **Six descriptions were blank after trimming whitespace.** They pass the null check. If I required at least one non-space character, 24,531 rows would remain.
 
-## Record Management
+<div id="advanced-record-management"></div>
 
-Record management is a crucial aspect of any data-driven system. It helps keep track of when and what data was added or updated in the system. Although LlamaIndex does not provide built-in record management features, you can implement your own system based on your needs.
+## What an index refresh actually does
 
-### Simple Record Management
+The service builds text from the title, optional English title, media type, and synopsis. It embeds that text in batches and sends the numeric ID, vector, and metadata to the [Qdrant adapter](https://github.com/mozayed007/Media-Recommender/blob/0de62b1869ae8b1c641f6073a198fe757cbdee8a/backend/app/core/qdrant_db.py). The adapter uses an upsert, so sending the same ID again replaces its point.
 
-For a simple record management system, you could keep a log file where each line records an operation on the index. Here's an example of what each line in the log file might look like:
+That leaves a gap. Imagine a title has a synopsis in January and loses it in the next export. The new batch skips the row. The previous vector can survive because the ingestion loop never asks Qdrant to remove it.
 
-```code
-2024-03-01 12:34:56, ADD, anime123, “Anime 123 description” 
-2024-03-01 12:35:07, UPDATE, anime456, “Updated Anime 456 description”
-```
+For the next refresh, I’d compare the set of eligible IDs with the IDs actually stored in the collection. Equal counts can hide one stale title and one missing title. **24,537 is the number of eligible rows in this snapshot.** I haven’t verified the contents of a running collection.
 
-Each line contains a timestamp, the operation (ADD or UPDATE), the ID of the anime, and the new description of the anime.
+## One field with two meanings
 
-## Advanced Record Management
+In this anime file, `media_type` describes a format such as `tv`, `ova`, or `movie`. In the [multi-source schema](https://github.com/mozayed007/Media-Recommender/blob/0de62b1869ae8b1c641f6073a198fe757cbdee8a/backend/src/data_processing/unified_schema.py), it describes categories such as anime, manga, and movies. Filtering the raw file for `media_type == "anime"` would return zero rows.
 
-For a more advanced record management system, you could use a separate database to keep track of the operations. This would allow you to run complex queries on your records and could be more efficient if you have a large number of operations.
-
-Here's an example of how you might structure your database:
-
-| Timestamp           | Operation | Anime ID | Description                   |
-|---------------------|-----------|----------|-------------------------------|
-| 2024-03-01 12:34:56 | ADD       | anime123 | "Anime 123 description"       |
-| 2024-03-01 12:35:07 | UPDATE    | anime456 | "Updated Anime 456 description" |
-
-Each row in the database represents an operation on the index.
-
-Remember, the choice between a simple and advanced record management system depends on your specific needs and the scale of your project.
+Before combining catalogs, I’d keep the category and format in separate fields. That way a search for anime can include both a TV series and a film, and a user can still narrow the results by format.

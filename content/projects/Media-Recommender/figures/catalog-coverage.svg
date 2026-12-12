@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="310" viewBox="0 0 640 310" role="img" aria-labelledby="title desc">
+  <title id="title">Anime catalog coverage</title>
+  <desc id="desc">One duplicate ID removed from 29,573 rows. Of the remaining 29,572 entries, 24,537 have a non-null synopsis and 5,035 lack one.</desc>
+  <rect x="0" y="0" width="640" height="310" rx="10" fill="#101b33"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+  <text x="26" y="44" font-size="28" font-weight="700" fill="#f2f6ff" text-anchor="start">January 2026 catalog</text>
+  <text x="26" y="90" font-size="23" font-weight="500" fill="#bbc9e3" text-anchor="start">29,573 rows</text>
+  <text x="614" y="90" font-size="22" font-weight="500" fill="#bbc9e3" text-anchor="end">1 duplicate removed</text>
+  <path d="M26 112H614" stroke="#425879" stroke-width="2"/>
+  <text x="26" y="155" font-size="25" font-weight="700" fill="#f2f6ff" text-anchor="start">29,572 unique IDs</text>
+  <rect x="26" y="175" width="487" height="55" rx="6" fill="#62e4cf"/>
+  <rect x="517" y="175" width="97" height="55" rx="6" fill="#ffca78"/>
+  <text x="45" y="211" font-size="25" font-weight="700" fill="#101b33" text-anchor="start">83%</text>
+  <text x="565" y="211" font-size="24" font-weight="700" fill="#101b33" text-anchor="middle">17%</text>
+  <text x="26" y="274" font-size="23" font-weight="700" fill="#62e4cf" text-anchor="start">24,537 eligible</text>
+  <text x="614" y="274" font-size="22" font-weight="700" fill="#ffca78" text-anchor="end">5,035 missing a synopsis</text>
+  </g>
+</svg>
