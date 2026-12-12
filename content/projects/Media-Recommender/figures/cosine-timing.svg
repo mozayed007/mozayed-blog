@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">Median lookup time</title>
+  <desc id="desc">The current method takes 157.81 ms. Using arrays takes 109.48 ms. Pre-normalizing dense vectors takes 9.56 ms and using sparse vectors takes 1.95 ms.</desc>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="0" y="0" width="600" height="400" rx="10" fill="#101b33"/>
+    <text x="25" y="42" font-size="27" fill="#f1f6ff" font-weight="700" text-anchor="start">Median time per title</text>
+    <text x="575" y="42" font-size="21" fill="#bbc9e3" font-weight="500" text-anchor="end">100 lookups</text>
+    <text x="25" y="89" font-size="22" fill="#bba8ff" font-weight="700" text-anchor="start">Project method</text>
+    <text x="575" y="89" font-size="23" fill="#f1f6ff" font-weight="700" text-anchor="end">157.81 ms</text>
+    <rect x="25" y="103" width="550" height="18" rx="2" fill="#2b3c5b"/>
+    <rect x="25" y="103" width="542.47" height="18" rx="2" fill="#bba8ff"/>
+    <text x="25" y="165" font-size="22" fill="#87bfff" font-weight="700" text-anchor="start">NumPy input</text>
+    <text x="575" y="165" font-size="23" fill="#f1f6ff" font-weight="700" text-anchor="end">109.48 ms</text>
+    <rect x="25" y="179" width="550" height="18" rx="2" fill="#2b3c5b"/>
+    <rect x="25" y="179" width="376.34" height="18" rx="2" fill="#87bfff"/>
+    <text x="25" y="241" font-size="22" fill="#ffca78" font-weight="700" text-anchor="start">Normalized dense</text>
+    <text x="575" y="241" font-size="23" fill="#f1f6ff" font-weight="700" text-anchor="end">9.56 ms</text>
+    <rect x="25" y="255" width="550" height="18" rx="2" fill="#2b3c5b"/>
+    <rect x="25" y="255" width="32.85" height="18" rx="2" fill="#ffca78"/>
+    <text x="25" y="317" font-size="22" fill="#63e1cf" font-weight="700" text-anchor="start">Normalized sparse</text>
+    <text x="575" y="317" font-size="23" fill="#f1f6ff" font-weight="700" text-anchor="end">1.95 ms</text>
+    <rect x="25" y="331" width="550" height="18" rx="2" fill="#2b3c5b"/>
+    <rect x="25" y="331" width="6.71" height="18" rx="2" fill="#63e1cf"/>
+    <text x="25" y="373" font-size="20" fill="#bbc9e3" font-weight="500" text-anchor="start">0</text>
+    <text x="300" y="373" font-size="20" fill="#bbc9e3" font-weight="500" text-anchor="middle">80 ms</text>
+    <text x="575" y="373" font-size="20" fill="#bbc9e3" font-weight="500" text-anchor="end">160 ms</text>
+  </g>
+</svg>

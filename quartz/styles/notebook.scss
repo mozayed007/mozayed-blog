@@ -401,7 +401,8 @@
 }
 
 // Keep the SVGs at their intrinsic aspect ratios before readers jump to a section.
-body[data-slug="resources/study-notes/gpu/llm-inference-tips-and-notes"] article img {
+body[data-slug="resources/study-notes/gpu/llm-inference-tips-and-notes"] article img,
+body[data-slug^="projects/media-recommender/"] article img[src$=".svg"] {
   display: block;
   box-sizing: border-box;
   width: 100%;

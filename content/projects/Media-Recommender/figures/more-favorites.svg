@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-labelledby="title desc">
+  <title id="title">Who gained from five favorites?</title>
+  <desc id="desc">Five versus one favorite, by number of hits. Across 1,031 users the collaborative method improved for 754, tied for 148, and declined for 129. Metadata improved for 556, tied for 292, and declined for 183.</desc>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="0" y="0" width="600" height="330" rx="10" fill="#101b33"/>
+    <text x="25" y="41" font-size="27" fill="#f1f6ff" font-weight="700" text-anchor="start">Five favorites versus one</text>
+    <rect x="26" y="66" width="19" height="19" rx="4" fill="#63e1cf"/>
+    <text x="55" y="83" font-size="21" fill="#bbc9e3" font-weight="500" text-anchor="start">More hits</text>
+    <rect x="231" y="66" width="19" height="19" rx="4" fill="#bba8ff"/>
+    <text x="260" y="83" font-size="21" fill="#bbc9e3" font-weight="500" text-anchor="start">Same</text>
+    <rect x="401" y="66" width="19" height="19" rx="4" fill="#ffca78"/>
+    <text x="430" y="83" font-size="21" fill="#bbc9e3" font-weight="500" text-anchor="start">Fewer hits</text>
+    <text x="25" y="130" font-size="22" fill="#f1f6ff" font-weight="700" text-anchor="start">Collaborative</text>
+    <rect x="25" y="142" width="400" height="41" rx="4" fill="#63e1cf"/>
+    <text x="226" y="170" font-size="21" fill="#101b33" font-weight="700" text-anchor="middle">754</text>
+    <rect x="427" y="142" width="77" height="41" rx="4" fill="#bba8ff"/>
+    <text x="466" y="170" font-size="21" fill="#101b33" font-weight="700" text-anchor="middle">148</text>
+    <rect x="506" y="142" width="67" height="41" rx="4" fill="#ffca78"/>
+    <text x="540" y="170" font-size="21" fill="#101b33" font-weight="700" text-anchor="middle">129</text>
+    <text x="25" y="223" font-size="22" fill="#f1f6ff" font-weight="700" text-anchor="start">Metadata</text>
+    <rect x="25" y="235" width="295" height="41" rx="4" fill="#63e1cf"/>
+    <text x="173" y="263" font-size="21" fill="#101b33" font-weight="700" text-anchor="middle">556</text>
+    <rect x="322" y="235" width="154" height="41" rx="4" fill="#bba8ff"/>
+    <text x="400" y="263" font-size="21" fill="#101b33" font-weight="700" text-anchor="middle">292</text>
+    <rect x="478" y="235" width="96" height="41" rx="4" fill="#ffca78"/>
+    <text x="527" y="263" font-size="21" fill="#101b33" font-weight="700" text-anchor="middle">183</text>
+    <text x="25" y="309" font-size="21" fill="#bbc9e3" font-weight="500" text-anchor="start">Each row counts the same 1,031 test users.</text>
+  </g>
+</svg>
