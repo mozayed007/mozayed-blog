@@ -1,5 +1,6 @@
 ---
-title: Spectrograms
+title: "Spectrograms and the Gabor transform"
+description: "How to see which frequencies appear in a signal and when."
 tags:
   - Frequency-Time
   - Study-Notes

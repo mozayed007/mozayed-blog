@@ -1,5 +1,7 @@
 ---
-title: Terminal Multiplexing
+title: "A practical guide to tmux"
+description: "Split panes, switch between projects, and keep terminal sessions alive after you disconnect."
+featured: terminal
 tags:
   - digital_tools   
   - apps

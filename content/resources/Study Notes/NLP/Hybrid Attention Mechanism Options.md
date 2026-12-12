@@ -1,5 +1,7 @@
 ---
-title: Hybrid Attention Mechanism Options
+title: "Hybrid attention mechanisms"
+description: "A closer look at Kimi Linear and DeepSeek Sparse Attention, with PyTorch examples."
+featured: stars
 tags:
   - NLP
   - Attention

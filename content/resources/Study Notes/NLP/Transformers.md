@@ -1,5 +1,6 @@
 ---
-title: Transformer
+title: "The Transformer architecture"
+description: "How the original Transformer uses attention in its encoder and decoder."
 tags:
   - NLP
   - LLM

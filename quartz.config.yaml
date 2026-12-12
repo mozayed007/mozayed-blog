@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: " MoZayed 😎 "
+  pageTitle: "MoZayed"
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -22,25 +22,25 @@ configuration:
       code: JetBrains Mono
     colors:
       lightMode:
-        light: "#f1f5f9"
-        lightgray: "#e2e8f0"
-        gray: "#94a3b8"
-        darkgray: "#475569"
-        dark: "#0f172a"
-        secondary: "#2563eb"
-        tertiary: "#0891b2"
-        highlight: rgba(37, 99, 235, 0.12)
-        textHighlight: "#fbbf2488"
+        light: "#f9fbff"
+        lightgray: "#dce3f0"
+        gray: "#53627b"
+        darkgray: "#34435d"
+        dark: "#101e3f"
+        secondary: "#5042ad"
+        tertiary: "#1c5b9a"
+        highlight: rgba(80, 66, 173, 0.08)
+        textHighlight: "#a0afff66"
       darkMode:
-        light: "#0a0a0a"
-        lightgray: "#141414"
-        gray: "#555555"
-        darkgray: "#e5e5e5"
-        dark: "#ffffff"
-        secondary: "#3b82f6"
-        tertiary: "#f59e0b"
-        highlight: rgba(59, 130, 246, 0.15)
-        textHighlight: "#f59e0b88"
+        light: "#090f20"
+        lightgray: "#242f48"
+        gray: "#a0aec8"
+        darkgray: "#c8d3e9"
+        dark: "#f3f6ff"
+        secondary: "#b6a6ff"
+        tertiary: "#8adfff"
+        highlight: rgba(161, 146, 255, 0.12)
+        textHighlight: "#9788ff55"
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
@@ -152,12 +152,12 @@ plugins:
   - source: github:quartz-community/tag-page
     enabled: true
   - source: github:quartz-community/explorer
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 50
   - source: github:quartz-community/graph
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -181,16 +181,18 @@ plugins:
       priority: 10
   - source: github:quartz-community/content-meta
     enabled: true
+    options:
+      showComma: false
     layout:
       position: beforeBody
       priority: 20
   - source: github:quartz-community/tag-list
     enabled: true
     layout:
-      position: beforeBody
+      position: afterBody
       priority: 30
   - source: github:quartz-community/page-title
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 10
@@ -227,12 +229,12 @@ plugins:
         GitHub: https://github.com/mozayed007
         LinkedIn: https://www.linkedin.com/in/mozayed007/
   - source: github:quartz-community/recent-notes
-    enabled: true
+    enabled: false
     layout:
       position: afterBody
       priority: 40
   - source: github:quartz-community/spacer
-    enabled: true
+    enabled: false
     options: {}
     order: 25
     layout:
@@ -252,7 +254,7 @@ plugins:
         - tags
         - aliases
       excludedProperties: []
-      hidePropertiesView: false
+      hidePropertiesView: true
       delimiters: ---
       language: yaml
     order: 5
@@ -279,13 +281,16 @@ layout:
         beforeBody: []
         left: []
         right: []
-    content: {}
+    content:
+      template: notebook
     folder:
+      template: notebook
       exclude:
         - reader-mode
       positions:
         right: []
     tag:
+      template: notebook
       exclude:
         - reader-mode
       positions:

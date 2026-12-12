@@ -1,5 +1,6 @@
 ---
-title: YT Downloader
+title: "Downloading playlists with yt-dlp"
+description: "Save a playlist and its subtitles in a named folder from the command line."
 tags:
   - digital_tools   
   - apps

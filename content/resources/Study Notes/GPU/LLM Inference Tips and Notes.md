@@ -1,5 +1,7 @@
 ---
-title: LLM Inference Tips and Optimization
+title: "10 optimizations for faster LLM inference"
+description: "From KV caching to continuous batching, what changes when you serve a model one token at a time?"
+featured: chip
 tags:
   - NLP
   - Attention

@@ -9,3 +9,5 @@ tags:
   - Experiments
 date: 2026-05-25
 ---
+
+This project explores how to recommend anime using both similarity between descriptions and shared categories, with LlamaIndex and Streamlit.

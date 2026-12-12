@@ -1,5 +1,6 @@
 ---
-title: Data Science Template
+title: "A data science project template"
+description: "A folder structure for datasets, notebooks, code, and reports."
 tags:
   - digital_tools   
   - apps

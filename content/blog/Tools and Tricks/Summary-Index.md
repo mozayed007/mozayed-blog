@@ -1,5 +1,6 @@
 ---
-title: Summary-Index
+title: Tools and tricks summary
+unlisted: true
 tags:
   - digital_tools   
   - apps

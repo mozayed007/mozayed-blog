@@ -1,5 +1,6 @@
 ---
-title: Resume Tips
+title: "Resume tips for new graduates"
+description: "What a hiring manager looks for when you have no full-time engineering experience."
 tags:
   - Career
   - Tips

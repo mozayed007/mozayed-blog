@@ -1,5 +1,6 @@
 ---
-title: Large Language Models  (Lecture 8)
+title: "Large language models, Berkeley lecture 8"
+description: "Tokenization, pretraining, and how scaling laws shape the training budget."
 tags:
   - NLP
   - LLM

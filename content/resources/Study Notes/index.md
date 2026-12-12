@@ -1,5 +1,5 @@
 ---
-title: Study Notes
+title: Study collections
 tags:
   - Technical   
   - Writing
@@ -7,4 +7,4 @@ tags:
   - Notes
 date: 2026-05-25
 ---
-## This is where my nerdy stuff stays.
+Course notes from Stanford and UC Berkeley, plus notes on inference, NLP, and audio.

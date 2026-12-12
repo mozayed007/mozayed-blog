@@ -1,5 +1,7 @@
 ---
-title: Taming My Chaotic Mind
+title: "Taming my chaotic mind"
+description: "How I think about deep work, errands, and the shift from student life to a full-time job."
+featured: cat
 tags:
   - Career
   - Tips

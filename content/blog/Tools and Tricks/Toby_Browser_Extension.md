@@ -1,5 +1,6 @@
 ---
-title: Organizing Browser
+title: "Organizing browser tabs with Toby"
+description: "Group related tabs into workspaces you can reopen or share."
 tags:
   - digital_tools   
   - apps

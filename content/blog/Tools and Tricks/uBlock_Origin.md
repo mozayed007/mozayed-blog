@@ -1,5 +1,6 @@
 ---
-title: AD Blocking
+title: "Getting started with uBlock Origin"
+description: "Set up browser filters for ads and trackers."
 tags:
   - digital_tools   
   - apps

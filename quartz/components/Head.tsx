@@ -99,6 +99,13 @@ export default (() => {
         {js
           .filter((resource) => resource.loadTime === "beforeDOMReady")
           .map((res) => JSResourceToScriptElement(res, true))}
+        <script
+          data-persist="true"
+          dangerouslySetInnerHTML={{
+            __html:
+              'if (!localStorage.getItem("theme")) document.documentElement.setAttribute("saved-theme", "dark")',
+          }}
+        />
         {additionalHead.map((resource) => {
           if (typeof resource === "function") {
             return resource(fileData)

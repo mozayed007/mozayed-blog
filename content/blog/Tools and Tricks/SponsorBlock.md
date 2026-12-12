@@ -1,5 +1,6 @@
 ---
-title: Sponsor ADs
+title: "Skipping sponsored segments with SponsorBlock"
+description: "How community timestamps help you skip sponsored sections of YouTube videos."
 tags:
   - digital_tools   
   - apps
