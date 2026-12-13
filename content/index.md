@@ -6,5 +6,5 @@ date: 2026-05-25
 
 # Hey, I’m MoZayed
 
-Research Engineer at **Sprints AI**.
+I work full-time as an Applied AI Engineer at **Volve Technologies**, focusing on evaluation and reliability.
 I write about machine learning, tools I use, and life beyond the keyboard.

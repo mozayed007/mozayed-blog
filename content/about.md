@@ -4,13 +4,14 @@ title: About Me
 
 # ![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=800&pause=1000&random=true&width=435&lines=+Hi+there!+I'm+MoZayed+%F0%9F%91%8B.) **ヾ(￣ ▽ ￣)**
 
-> 🌱 **Currently** a **Research Engineer** at Sprints AI, building production-grade multi-tenant AI Learning Companion platforms with agent workflows, hybrid RAG, and **neuroscience-inspired memory systems**.
+> I work full-time as an **Applied AI Engineer at Volve Technologies**, where I evaluate language models and retrieval systems.
+> Previously, I built search and memory features for an AI learning assistant at **Sprints AI**.
 >
-> Parallelly conducting **independent memory research** through the LiveMem / THEN project — a stateful live memory extension that decouples model training from episodic memory ingestion and query-time recall.
+> In my own projects, I compare retrieval methods on textbook questions and test how language models retain information across sessions.
 
 ## 👨‍💻 | About Me
 
-- 🛠️ With hands-on experience in **freelancing**, **online tutoring**, and **contractor roles**, I've delivered solutions across Machine Learning, Deep Learning, NLP, LLMs, autonomous agents, and production systems.
+- 🛠️ With hands-on experience in **freelancing**, **online tutoring**, and **research roles**, I've delivered solutions across Machine Learning, Deep Learning, NLP, LLMs, autonomous agents, and production systems.
 - 🧑🏻‍💻 Right now I'm experimenting with **PEFT** techniques (LoRA/QLoRA/DoRA) beyond NLP — applying them to Computer Vision, Generative AI (recommendation systems, RAG pipelines), benchmarking & evaluation frameworks, and novel data representation systems.
 
 > *"To the vector store, or the knowledge graph… maybe both, maybe something entirely new."*
@@ -65,10 +66,10 @@ title: About Me
 
 | Platform | Link |
 |----------|------|
-| 📝 **Blog** | [mozayed007.github.io/mozayed-blog](https://mozayed007.github.io/mozayed-blog) |
+| 📝 **Blog** | [blog.mo-zayed.com](https://blog.mo-zayed.com/) |
 | 🐦 **X / Twitter** | [@MoZayed007](https://x.com/MoZayed007) |
 | 🤝 **LinkedIn** | [linkedin.com/in/mozayed007](https://www.linkedin.com/in/mozayed007/) |
-| ⚙️ **Portfolio** | [portfolio.mo-zayed.com](https://portfolio.mo-zayed.com/) |
+| ⚙️ **Portfolio** | [www.mo-zayed.com](https://www.mo-zayed.com/) |
 | 📧 **Personal / Business** | moh.z.ahmed007@gmail.com |
 | 📧 **Academic** | s-mohamedzayed@zewailcity.edu.eg |
 
