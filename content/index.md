@@ -6,5 +6,5 @@ date: 2026-05-25
 
 # Hey, I’m MoZayed
 
-I work full-time as an Applied AI Engineer at **Volve Technologies**, focusing on evaluation and reliability.
+I’m a full-time Applied AI Engineer at **Volve Technologies**, where I own quality and cost for AI contract review and conflict detection.
 I write about machine learning, tools I use, and life beyond the keyboard.

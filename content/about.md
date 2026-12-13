@@ -4,7 +4,9 @@ title: About Me
 
 # ![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=800&pause=1000&random=true&width=435&lines=+Hi+there!+I'm+MoZayed+%F0%9F%91%8B.) **ヾ(￣ ▽ ￣)**
 
-> I work full-time as an **Applied AI Engineer at Volve Technologies**, where I evaluate language models and retrieval systems.
+> I work full-time as an **Applied AI Engineer at Volve Technologies**, where I own quality and cost for AI contract review and conflict detection.
+> I led an effort that cut chat cost per input token by **36%** without adding usage caps.
+> I also built the daily review evaluation system. A blind comparison of LLM judges and a redesign of how we grade against source documents cut cost per graded record by **81%**.
 > Previously, I built search and memory features for an AI learning assistant at **Sprints AI**.
 >
 > In my own projects, I compare retrieval methods on textbook questions and test how language models retain information across sessions.
