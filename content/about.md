@@ -7,7 +7,10 @@ title: About Me
 > I work full-time as an **Applied AI Engineer at Volve Technologies**, where I own quality and cost for AI contract review and conflict detection.
 > I led an effort that cut chat cost per input token by **36%** without adding usage caps.
 > I also built the daily review evaluation system. A blind comparison of LLM judges and a redesign of how we grade against source documents cut cost per graded record by **81%**.
-> Previously, I built search and memory features for an AI learning assistant at **Sprints AI**.
+>
+> As a Research Engineer in R&D at **Sprints AI**, I owned AI Companion end to end. I built the tools that let learners follow an answer back to a video timestamp, a PDF region or a line of code. I also built the memory service and designed **20 scenarios** to test what the tutor remembered across sessions, how it handled changing preferences and whether it kept learners' histories separate.
+>
+> At **Dark Entry**, I built a Python and Rust engine for **50+ concurrent feeds**. I made retries safe by tracking which records had already been processed. When a feed failed, the system paused it, kept the others running and resumed it automatically after recovery.
 >
 > In my own projects, I compare retrieval methods on textbook questions and test how language models retain information across sessions.
 
